@@ -85,6 +85,7 @@ describe('dsh client bundle', () => {
 
     const style = document.querySelector('style[data-dsh-plugin="dsh-sidenote"]')
     expect(style?.textContent).toContain('.sn-root')
+    expect(style?.textContent).toContain("html[data-theme='dark']")
 
     // Disposal is part of the bundle contract: styles must be removable.
     for (const cleanup of cleanups) cleanup()

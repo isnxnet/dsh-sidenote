@@ -97,7 +97,7 @@ export from one can be imported into the other.
 ```bash
 npm install
 npm run typecheck
-npm test          # 65 tests: model, storage, editor, tasks, search, import/export, UI, bundle
+npm test          # 66 tests: model, storage, editor, tasks, search, import/export, UI, bundle
 npm run build     # dist/client.js
 ```
 

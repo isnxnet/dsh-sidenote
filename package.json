@@ -1,0 +1,54 @@
+{
+  "name": "dsh-sidenote",
+  "version": "0.1.0",
+  "description": "SideNote — a lightweight notepad sidebar for DeepSeek Harness.",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "Kevin Wu"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "notepad",
+    "notes"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./dist/client.js"
+  },
+  "files": [
+    "index.js",
+    "assets/icon.svg",
+    "dist/client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:client": "node scripts/build-client.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "sync:shared": "node scripts/sync-shared.mjs"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "esbuild": "^0.24.0",
+    "jsdom": "^25.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
